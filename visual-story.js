@@ -27,3 +27,26 @@
    observer.observe(share);
  }
 })();
+
+(() => {
+ const input=document.getElementById('ipk');
+ if(!input)return;
+ const rate=156.76, fixed=9584.69;
+ const format=n=>n.toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2})+' ₽';
+ const el=id=>document.getElementById(id);
+ const presets=[...document.querySelectorAll('[data-ipk]')];
+ function updateFormula(){
+   const value=Number(input.value),part=value*rate,total=part+fixed,pct=part/total*100;
+   el('ipk-value').textContent=String(value);
+   el('ipk-math').textContent=value+' × '+format(rate);
+   el('ipk-part').textContent=format(part);
+   el('ipk-total').textContent=format(total);
+   el('ipk-meter').style.width=pct+'%';
+   el('fixed-meter').style.width=(100-pct)+'%';
+   el('ipk-meter').parentElement.setAttribute('aria-label','Балльная часть '+format(part)+', фиксированная '+format(fixed));
+   presets.forEach(button=>button.setAttribute('aria-pressed',String(Number(button.dataset.ipk)===value)));
+ }
+ presets.forEach(button=>button.addEventListener('click',()=>{input.value=button.dataset.ipk;updateFormula()}));
+ input.addEventListener('input',updateFormula);
+ updateFormula();
+})();
