@@ -1,0 +1,12 @@
+/* The route stays marked after the detail panel updates. */
+.station[data-step].trail-passed { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .32em; }
+.flow .connector.trail-passed { background-color: currentColor; opacity: .7; }
+:is(.station,.segmented button,.persona-controls button,#quiz-buttons button,#next-question):focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+@media (pointer:coarse) {
+  :is(.station,.segmented button,.persona-controls button,#quiz-buttons button,#next-question) { min-height:44px; touch-action:manipulation; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  :is(.station,.segmented button,.persona-controls button,#quiz-buttons button,#next-question):active { transform:translateY(1px); }
+  @keyframes receipt-enter { from {opacity:.72; transform:translateY(5px)} to {opacity:1;transform:none} }
+  .interaction-enter { animation:receipt-enter .24s ease-out both; }
+}

@@ -1,0 +1,53 @@
+<svg viewBox="0 0 760 670" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="illustration-title">
+<title id="illustration-title">Два поколения соединены общим пенсионным маршрутом</title>
+<defs><clipPath id="frame"><rect x="0" y="0" width="760" height="670" rx="4"/></clipPath><pattern id="jacket" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9L9 0" stroke="#fff" stroke-opacity=".14" stroke-width="1"/></pattern><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>
+<g clip-path="url(#frame)">
+<rect width="760" height="670" fill="#e1e9f4"/>
+<circle cx="404" cy="320" r="290" fill="#f2ca46"/>
+<circle cx="404" cy="320" r="272" fill="none" stroke="#193e95" stroke-opacity=".23" stroke-width="1.5"/>
+<circle cx="404" cy="320" r="260" fill="none" stroke="#193e95" stroke-opacity=".12" stroke-width="1.5"/>
+<path d="M34 134H152L204 82H353" stroke="#193e95" stroke-width="2" fill="none" stroke-dasharray="4 7"/>
+<text x="34" y="42" font-size="12" font-weight="700" font-family="Segoe UI,Arial" fill="#193e95">ОДНА СИСТЕМА</text>
+<text x="34" y="60" font-size="12" font-weight="700" font-family="Segoe UI,Arial" fill="#193e95">РАЗНЫЕ ПОКОЛЕНИЯ</text>
+<!-- The younger person's blue coat, paper and face. -->
+<path d="M73 657Q74 538 121 454Q147 410 197 397L312 396Q381 424 407 486L445 670Z" fill="#244ba4"/>
+<path d="M73 657Q74 538 121 454Q147 410 197 397L312 396Q381 424 407 486L445 670Z" fill="url(#jacket)"/>
+<path d="M216 361L215 426Q253 457 298 420L293 352Z" fill="#cd926b"/>
+<path d="M199 426L237 476L215 505L180 439Z" fill="#e7edf5"/>
+<path d="M300 422L273 477L300 506L332 439Z" fill="#e7edf5"/>
+<path d="M162 286Q156 214 210 184Q246 164 290 182Q345 201 345 272Q341 353 301 388Q253 423 207 382Q164 347 162 286Z" fill="#edb58a"/>
+<path d="M164 311Q136 272 143 224Q149 169 201 151Q252 128 305 158Q357 188 357 270Q354 299 337 319L330 264Q293 253 260 219Q233 246 178 252L174 318Z" fill="#15284c"/>
+<path d="M144 276Q127 299 145 351Q159 389 186 405L177 311Z" fill="#15284c"/>
+<path d="M345 278Q369 300 346 349Q337 371 320 380L334 310Z" fill="#15284c"/>
+<path d="M175 283Q150 278 151 307Q152 328 178 327Z" fill="#edb58a"/>
+<path d="M333 283Q359 277 358 307Q356 328 332 327Z" fill="#edb58a"/>
+<path d="M199 279Q213 271 229 277M278 277Q293 271 306 278" stroke="#15284c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="216" cy="291" r="4.3" fill="#15284c"/><circle cx="291" cy="291" r="4.3" fill="#15284c"/>
+<path d="M254 288L248 320L259 322" fill="none" stroke="#ad6b50" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M237 344Q256 358 277 343" fill="none" stroke="#974d45" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M183 324Q197 321 207 329M293 329Q305 321 321 324" fill="none" stroke="#cb896f" stroke-width="3" opacity=".8"/>
+<path d="M117 566Q144 539 179 560L275 608L263 649L137 625Q101 615 117 566Z" fill="#d89c76"/>
+<g transform="translate(140 494) rotate(-12)"><rect x="0" y="0" width="161" height="144" rx="3" fill="#eef2f8"/><rect x="9" y="9" width="143" height="126" fill="none" stroke="#193e95" stroke-width="1.4"/><path d="M20 29H135M20 42H93M20 81H130M20 92H135M20 103H74" stroke="#193e95" stroke-width="3"/><circle cx="114" cy="64" r="14" fill="#f2ca46"/><text x="114" y="71" font-size="19" font-weight="bold" text-anchor="middle" fill="#193e95">₽</text></g>
+<path d="M158 590Q175 578 193 591L229 616Q242 633 220 640L179 632Q156 632 148 617Z" fill="#edb58a"/>
+<!-- The older person's warm face, knit coat and scarf. -->
+<path d="M361 670Q367 512 411 450Q441 408 487 397H604Q662 420 691 482Q718 543 729 670Z" fill="#162b53"/>
+<path d="M485 364L480 431Q531 452 567 427L570 362Z" fill="#d19b78"/>
+<path d="M449 273Q440 208 497 181Q542 161 587 183Q646 211 643 278Q639 351 596 387Q547 418 501 386Q451 351 449 273Z" fill="#eac09a"/>
+<path d="M447 303Q425 282 430 238Q432 201 454 184Q461 138 502 134Q533 125 552 142Q586 124 613 148Q650 163 661 216Q670 257 646 307L635 253Q612 241 591 215Q557 247 512 232Q486 249 459 249L459 308Z" fill="#f3f5f6"/>
+<path d="M445 247Q430 225 452 199M472 180Q493 155 516 161M544 167Q583 150 613 175M629 191Q653 222 646 247" stroke="#a9b5c8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M461 279Q436 274 437 302Q440 327 464 324M632 279Q657 274 657 302Q654 327 631 324" fill="#eac09a"/>
+<path d="M471 274Q490 269 509 274M579 275Q598 269 615 276" stroke="#8f776b" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g fill="none" stroke="#193e95" stroke-width="4"><rect x="462" y="280" width="66" height="45" rx="18"/><rect x="560" y="280" width="66" height="45" rx="18"/><path d="M528 298Q544 287 560 298M462 294L450 288M626 294L638 287"/></g>
+<circle cx="497" cy="299" r="4" fill="#15284c"/><circle cx="592" cy="299" r="4" fill="#15284c"/>
+<path d="M544 293L536 328L549 331M492 336Q479 334 471 329M597 337Q612 335 620 329" stroke="#ad8066" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<path d="M522 349Q546 365 570 347M508 345Q501 353 504 362M580 345Q587 353 584 361" fill="none" stroke="#9e6558" stroke-width="3" stroke-linecap="round"/>
+<path d="M455 424Q490 409 530 435Q561 414 604 425L638 482L587 520L559 476L526 515L464 480Z" fill="#f2ca46"/>
+<path d="M465 435L524 491M486 423L551 478M565 438L609 477" stroke="#d4aa32" stroke-width="3"/>
+<path d="M587 503L611 655L565 670L548 535Z" fill="#f2ca46"/>
+<path d="M618 560Q644 544 669 556L705 594Q708 618 686 627L628 614Q600 598 618 560Z" fill="#d7a47f"/>
+<path d="M632 555L667 566L685 587" stroke="#ad8066" stroke-width="3" fill="none"/>
+<!-- Coin-like pension statement, the destination of the route. -->
+<g transform="translate(583 477) rotate(8)"><rect x="5" y="6" width="122" height="79" rx="4" fill="#0d1d39" opacity=".42"/><rect width="122" height="79" rx="4" fill="#f6f7f8"/><path d="M12 14H83M12 21H66" stroke="#193e95" stroke-width="3"/><text x="12" y="62" fill="#193e95" font-size="35" font-weight="700" font-family="Segoe UI,Arial">₽</text><circle cx="91" cy="48" r="18" fill="#f2ca46"/><path d="m83 48 6 6 12-15" fill="none" stroke="#193e95" stroke-width="3"/></g>
+<rect width="760" height="670" filter="url(#grain)" opacity=".055" pointer-events="none"/>
+<g class="cover-annotation"><rect x="23" y="594" width="124" height="43" fill="#f5f6f8"/><text x="35" y="611" fill="#193e95" font-family="Segoe UI,Arial" font-size="11">СЕГОДНЯ</text><text x="35" y="626" fill="#193e95" font-family="Segoe UI,Arial" font-size="14" font-weight="bold">Первые права</text><rect x="615" y="87" width="124" height="43" fill="#193e95"/><text x="627" y="103" fill="#dbe4fa" font-family="Segoe UI,Arial" font-size="11">БУДУЩЕЕ</text><text x="627" y="120" fill="#fff" font-family="Segoe UI,Arial" font-size="14" font-weight="bold">Выплата</text></g>
+</g></svg>
